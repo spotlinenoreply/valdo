@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to the history and core principles of personal data protection and the GDPR.">
+  <title>Personal Data Protection and the GDPR</title>
+  <style>
+    :root { color-scheme: light; --ink:#172b3a; --muted:#526575; --paper:#f4f7f8; --card:#fff; --teal:#087e83; --line:#dce6e8; --gold:#f2c66d; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { background:linear-gradient(130deg,#10394b,#087e83); color:white; padding:4.5rem 1.25rem 3.5rem; }
+    .wrap { max-width:1000px; margin:auto; }
+    .eyebrow { color:#b8e4df; font-size:.82rem; font-weight:750; letter-spacing:.13em; text-transform:uppercase; }
+    h1 { max-width:760px; margin:.6rem 0 1rem; font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; letter-spacing:-.04em; }
+    header p { max-width:740px; color:#e4f2f2; font-size:1.1rem; margin:0; }
+    main { padding:2rem 1.25rem 4rem; }
+    section { margin:1.5rem 0; padding:clamp(1.25rem,3vw,2rem); background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:0 10px 28px #173a4a0a; }
+    h2 { margin:0 0 1rem; font-size:1.65rem; letter-spacing:-.025em; }
+    h3 { margin:.2rem 0 .45rem; font-size:1.08rem; }
+    p { margin:.5rem 0 1rem; }
+    .muted { color:var(--muted); }
+    .timeline { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:1rem; }
+    .event { padding:1.1rem; border-left:4px solid var(--teal); background:#f2f8f8; border-radius:8px; }
+    .year { color:var(--teal); font-weight:800; }
+    .callout { padding:1rem 1.2rem; background:#fff7e6; border-left:4px solid var(--gold); border-radius:8px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; }
+    .tile { padding:1rem; border:1px solid var(--line); border-radius:12px; background:#fbfdfd; }
+    .tile p { margin:.25rem 0 0; color:var(--muted); }
+    ol.principles { padding-left:1.5rem; }
+    ol.principles li { padding:.3rem 0 .7rem .25rem; }
+    strong { color:#123e4c; }
+    footer { padding:1.5rem 1.25rem; color:var(--muted); text-align:center; font-size:.9rem; }
+    @media print { body { background:white; } header { padding:2rem; } section { box-shadow:none; break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">A short guide</div>
+      <h1>Personal Data Protection and the GDPR</h1>
+      <p>How privacy protection developed in Europe, what personal data means, and the main rules that guide its use.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Why data protection matters</h2>
+      <p>Today, digital systems make it possible to search, combine, and share information across many databases at great speed. These activities can reveal intimate details about people. When technical measures alone cannot fully protect privacy, legal safeguards set limits on how personal data may be used.</p>
+      <p class="muted">In the era of paper records, finding and combining information was slower, more expensive, and required considerable effort. Digital networks changed that balance.</p>
+    </section>
+
+    <section>
+      <h2>Milestones in European data protection</h2>
+      <div class="timeline">
+        <article class="event"><div class="year">28 January 1981</div><h3>Convention 108</h3><p>The Council of Europe adopted Convention 108 (ETS No. 108), an early international agreement focused on protecting individuals in relation to automatic processing of personal data.</p></article>
+        <article class="event"><div class="year">24 October 1995</div><h3>Directive 95/46/EC</h3><p>The European Parliament and Council adopted the Data Protection Directive. It established common practices for protecting individuals and supporting the free movement of personal data in Europe.</p></article>
+        <article class="event"><div class="year">April 2016</div><h3>GDPR adopted</h3><p>The European Union adopted Regulation (EU) 2016/679, the General Data Protection Regulation (GDPR), replacing the 1995 Directive.</p></article>
+        <article class="event"><div class="year">25 May 2018</div><h3>GDPR applies</h3><p>The GDPR became applicable across the European Union, establishing a common framework for personal data protection.</p></article>
+      </div>
+      <p class="callout"><strong>Estonia:</strong> Convention 108 was ratified by the Estonian Parliament (RT II, 2001, 1, 3). Estonia’s earlier Personal Data Protection Act dated from 1996; the current framework is shaped by the GDPR and Estonia’s national implementing law.</p>
+    </section>
+
+    <section>
+      <h2>What counts as personal data?</h2>
+      <p>Personal data means any information relating to an identified or identifiable natural person (the <em>data subject</em>; Estonian: <em>andmesubjekt</em>). A person may be identified directly or indirectly.</p>
+      <p>Identification may be possible from a name, identification number, location data, online identifier, or a combination of factors relating to physical, physiological, genetic, mental, economic, cultural, or social identity. This is the principle of <strong>indirect identification</strong>: information can identify someone when combined with other available information, even if it does not name them by itself.</p>
+    </section>
+
+    <section>
+      <h2>Pseudonymisation and anonymisation</h2>
+      <div class="grid">
+        <article class="tile"><h3>Pseudonymisation</h3><p>Processing personal data so it cannot be attributed to a specific person without additional information. That additional information must be kept separately and protected with technical and organisational measures. Pseudonymised data remains personal data.</p></article>
+        <article class="tile"><h3>Anonymisation</h3><p>Data is anonymised when a person can no longer be identified by means reasonably likely to be used. Properly anonymised information is no longer personal data under the GDPR.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Who is involved in processing?</h2>
+      <div class="grid">
+        <article class="tile"><h3>Controller <span class="muted">(vastutav töötleja)</span></h3><p>A person or organisation that determines why and how personal data is processed. Controllers may make these decisions alone or jointly.</p></article>
+        <article class="tile"><h3>Processor <span class="muted">(volitatud töötleja)</span></h3><p>A person or organisation that processes personal data on the controller’s behalf. The processor must follow documented instructions and the processing contract, and must meet GDPR requirements for security and incident handling.</p></article>
+        <article class="tile"><h3>Third party <span class="muted">(kolmas isik)</span></h3><p>A person or organisation other than the data subject, controller, processor, or people authorised to process data under the direct authority of the controller or processor. Outsourcing and other arrangements should be assessed individually, with responsibilities clearly assigned.</p></article>
+      </div>
+      <p class="muted">Controllers can use one or more processors. Their roles, responsibilities, instructions, and security duties should be set out clearly in the relevant agreement.</p>
+    </section>
+
+    <section>
+      <h2>Core principles of the GDPR</h2>
+      <ol class="principles">
+        <li><strong>Lawfulness, fairness, and transparency.</strong> Process personal data lawfully, fairly, and in a way that is clear to the data subject.</li>
+        <li><strong>Purpose limitation.</strong> Collect data for specified, explicit, and legitimate purposes. Do not use it later in a way incompatible with those purposes. Archiving in the public interest, scientific or historical research, and statistical purposes may be compatible under the GDPR’s conditions.</li>
+        <li><strong>Data minimisation.</strong> Keep data adequate, relevant, and limited to what is necessary for the purpose.</li>
+        <li><strong>Accuracy.</strong> Keep data accurate and up to date where needed, and take reasonable steps to correct or erase inaccurate data without delay.</li>
+        <li><strong>Storage limitation.</strong> Keep identifiable data only as long as necessary for its purpose, subject to safeguards and the GDPR’s provisions for archiving, research, and statistics.</li>
+        <li><strong>Integrity and confidentiality.</strong> Protect data against unauthorised or unlawful processing, accidental loss, destruction, or damage using appropriate technical and organisational measures.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Transparency in practice</h2>
+      <p>Information for the public or data subjects should be concise, accessible, and easy to understand. This matters especially when many actors and complex technologies make it hard for people to know whether their data is collected, who uses it, and why—for example, in online advertising.</p>
+      <p>When information is addressed to a child, it should use clear, plain language that the child can understand. Visual aids can help where they make the information easier to follow.</p>
+    </section>
+
+    <section>
+      <h2>Six lawful bases for processing</h2>
+      <p>A controller must identify an applicable lawful basis for each processing purpose:</p>
+      <div class="grid">
+        <article class="tile"><h3>1. Consent</h3><p>The data subject has agreed to processing for one or more specific purposes.</p></article>
+        <article class="tile"><h3>2. Contract</h3><p>Processing is necessary to perform a contract with the data subject, or to take requested steps before entering into one.</p></article>
+        <article class="tile"><h3>3. Legal obligation</h3><p>Processing is necessary for the controller to comply with a legal obligation.</p></article>
+        <article class="tile"><h3>4. Vital interests</h3><p>Processing is necessary to protect the vital interests of the data subject or another natural person.</p></article>
+        <article class="tile"><h3>5. Public task or official authority</h3><p>Processing is necessary to perform a task in the public interest or exercise official authority vested in the controller.</p></article>
+        <article class="tile"><h3>6. Legitimate interests</h3><p>Processing is necessary for legitimate interests pursued by the controller or a third party, unless the data subject’s interests or fundamental rights and freedoms take precedence. This basis requires particular care where the data subject is a child.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Special categories of personal data</h2>
+      <p>The GDPR gives extra protection to special categories of personal data. They include:</p>
+      <div class="grid">
+        <article class="tile">Data revealing racial or ethnic origin</article>
+        <article class="tile">Data revealing political opinions</article>
+        <article class="tile">Data concerning religious or philosophical beliefs</article>
+        <article class="tile">Data concerning trade union membership</article>
+        <article class="tile">Genetic data</article>
+        <article class="tile">Biometric data used to uniquely identify a person</article>
+        <article class="tile">Data concerning health</article>
+        <article class="tile">Data concerning a person’s sex life or sexual orientation</article>
+      </div>
+    </section>
+
+    <section>
+      <h2>When special-category data may be processed</h2>
+      <p>Processing special-category data is generally prohibited unless a specific GDPR exception applies, alongside a lawful basis under Article 6 and any applicable Union or national law. The exceptions include:</p>
+      <ol class="principles">
+        <li><strong>Explicit consent</strong> for one or more specified purposes, unless Union or Member State law provides that the prohibition cannot be lifted by the data subject’s consent.</li>
+        <li><strong>Employment, social security, and social protection law</strong> where processing is necessary to exercise specific rights or meet specific obligations of the controller or data subject, and is authorised by law or a collective agreement with safeguards.</li>
+        <li><strong>Vital interests</strong> where processing is necessary to protect the data subject or another person and the data subject is physically or legally incapable of giving consent.</li>
+        <li><strong>Not-for-profit bodies</strong> with a political, philosophical, religious, or trade union aim may process data about members, former members, or people in regular contact in connection with their purposes, with safeguards. Data generally must not be disclosed outside the body without consent.</li>
+        <li><strong>Data made public by the data subject</strong>, where the data subject has manifestly made it public.</li>
+        <li><strong>Legal claims and judicial acts</strong> where processing is necessary to establish, exercise, or defend legal claims, or when courts act in their judicial capacity.</li>
+        <li><strong>Substantial public interest</strong> where authorised by law, proportionate, respectful of the essence of data-protection rights, and accompanied by suitable safeguards.</li>
+        <li><strong>Health and social care</strong>, including preventive or occupational medicine, work-capacity assessment, diagnosis, care or treatment, and management of health or social-care systems, subject to the GDPR’s conditions and safeguards.</li>
+        <li><strong>Public health</strong> where necessary for reasons of public interest, such as protection from serious cross-border health threats or maintaining high standards of healthcare, medicines, and medical devices.</li>
+        <li><strong>Archiving, research, and statistics</strong> where necessary for public-interest archiving or scientific, historical, or statistical purposes, with proportionality and suitable safeguards.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Data-subject rights: correction and erasure</h2>
+      <p>When personal data is rectified, erased, or restricted, the controller must communicate the change to recipients who received the data, unless doing so is impossible or would involve disproportionate effort. If the data subject asks, the controller must tell them about those recipients.</p>
+      <h3>The right to erasure</h3>
+      <p>The data subject may have the right to obtain erasure (often called the <em>right to be forgotten</em>; Estonian: <em>õigus olla unustatud</em>) where, for example:</p>
+      <ol>
+        <li>The data is no longer necessary for the purposes for which it was collected or otherwise processed.</li>
+        <li>The data subject withdraws consent and there is no other legal ground for processing.</li>
+        <li>The data subject objects and there are no overriding legitimate grounds for processing.</li>
+        <li>The data has been unlawfully processed.</li>
+        <li>The data must be erased to comply with a legal obligation.</li>
+        <li>The data was collected in relation to the offer of information-society services to a child under the conditions set out in the GDPR.</li>
+      </ol>
+      <p>Erasure is not absolute. The GDPR provides exceptions where processing is necessary, including for freedom of expression and information; legal obligations or public tasks; public health; qualifying archiving, research, or statistical purposes where erasure would seriously impair the objectives; and the establishment, exercise, or defence of legal claims.</p>
+    </section>
+
+    <section>
+      <h2>Processor obligations</h2>
+      <p>Processors have direct duties under the GDPR and must support the controller in meeting its obligations. These include:</p>
+      <ol class="principles">
+        <li>Process personal data only on documented instructions from the controller, unless Union or Member State law requires otherwise.</li>
+        <li>Ensure people authorised to process the data are bound by confidentiality or a suitable statutory duty.</li>
+        <li>Take appropriate security measures and help the controller meet security obligations.</li>
+        <li>Do not appoint another processor without the controller’s prior specific or general written authorisation, and meet the required contract and flow-down safeguards.</li>
+        <li>Assist the controller, where possible and appropriate to the processing, in responding to data-subject rights requests.</li>
+        <li>Assist with security, breach notifications, DPIAs, and prior consultation as required by the GDPR and the processing arrangement.</li>
+        <li>At the controller’s choice, delete or return personal data at the end of the services and delete copies, unless law requires storage.</li>
+        <li>Provide information needed to demonstrate compliance and contribute to audits or inspections arranged by the controller.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Records of processing activities</h2>
+      <p>Controllers and processors subject to the record-keeping requirement must document relevant processing activities. A controller’s record generally includes:</p>
+      <ol class="principles">
+        <li>The controller’s name and contact details, any joint controller, representative, and data protection officer.</li>
+        <li>The purposes of processing.</li>
+        <li>Categories of data subjects and categories of personal data.</li>
+        <li>Categories of recipients, including recipients in third countries or international organisations.</li>
+        <li>Where applicable, transfers to third countries or international organisations and documentation of suitable safeguards.</li>
+        <li>Where possible, planned time limits for erasure of different categories of data.</li>
+        <li>Where possible, a general description of technical and organisational security measures.</li>
+      </ol>
+      <p class="muted">The GDPR includes limited exceptions to the record-keeping requirement, including for some organisations with fewer than 250 employees; the exception does not apply to all processing.</p>
+    </section>
+
+    <section>
+      <h2>Data protection officer</h2>
+      <p>A data protection officer (DPO) may be an individual within the organisation or an external service provider. If a legal entity provides the DPO service, a specific contact person should be identified for the supervisory authority and data subjects.</p>
+      <h3>When a DPO is required</h3>
+      <ul>
+        <li>Processing is carried out by a public authority or body, except courts acting in their judicial capacity.</li>
+        <li>The controller’s or processor’s core activities involve regular and systematic monitoring of people on a large scale.</li>
+        <li>The core activities involve large-scale processing of special-category data or personal data about criminal convictions and offences.</li>
+      </ul>
+      <h3>What the DPO does</h3>
+      <ul>
+        <li>Inform and advise the organisation and its staff about their GDPR obligations.</li>
+        <li>Monitor compliance, including assigned responsibilities, awareness, training, and audits.</li>
+        <li>Advise on DPIAs and monitor their performance.</li>
+        <li>Cooperate with the supervisory authority and act as its contact point, including for prior consultation.</li>
+        <li>Serve as a contact for data subjects on processing and their rights.</li>
+      </ul>
+      <p>The DPO must be able to act independently: they should receive no instructions about their tasks, report to the highest management level, and not be dismissed or penalised for performing their duties. They are bound by secrecy or confidentiality and may take on other tasks only where these do not create a conflict of interests.</p>
+    </section>
+
+    <section>
+      <h2>Security and personal-data breaches</h2>
+      <p>Controllers and processors must implement technical and organisational measures appropriate to the risk. Depending on the circumstances, measures can include:</p>
+      <ol class="principles">
+        <li>Pseudonymisation and encryption of personal data.</li>
+        <li>Ongoing confidentiality, integrity, availability, and resilience of systems and services.</li>
+        <li>Timely restoration of access and availability after a physical or technical incident.</li>
+        <li>Regular testing and evaluation of the effectiveness of security measures.</li>
+      </ol>
+      <h3>Notifying the supervisory authority</h3>
+      <p>When a personal-data breach is likely to risk people’s rights and freedoms, the controller must notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of it. A late notification must explain the delay. Notification is not required where the breach is unlikely to create such a risk.</p>
+      <p>A notification should describe the breach and, where possible, the affected categories and approximate numbers of people and records; provide DPO or other contact details; describe likely consequences; and describe steps taken or proposed to address the breach and mitigate harm.</p>
+      <h3>Communicating with affected people</h3>
+      <p>If a breach is likely to result in a high risk to people’s rights and freedoms, the controller must communicate it to affected data subjects in clear language. The communication should explain the nature of the breach, give a contact point, describe likely consequences, and outline measures taken or proposed.</p>
+      <p>The GDPR provides exceptions, including where effective technical safeguards make the data unintelligible to unauthorised people, subsequent measures mean the high risk is no longer likely, or direct communication would involve disproportionate effort (in which case an equally effective public communication may be used).</p>
+    </section>
+
+    <section>
+      <h2>Data protection impact assessments</h2>
+      <p>A data protection impact assessment (DPIA; Estonian: <em>andmekaitsealane mõjuhinnang</em>) is a structured assessment of how planned processing may affect people. A DPIA is required where processing is likely to result in a high risk, including these cases:</p>
+      <ol class="principles">
+        <li>Systematic and extensive evaluation of personal aspects based on automated processing, including profiling, where decisions have legal or similarly significant effects.</li>
+        <li>Large-scale processing of special-category data or personal data about criminal convictions and offences.</li>
+        <li>Large-scale systematic monitoring of a publicly accessible area.</li>
+      </ol>
+      <p>A DPIA should include a systematic description of the processing and its purposes; an assessment of necessity and proportionality; an assessment of risks to people’s rights and freedoms; and measures to address those risks, including safeguards and security measures. The controller must seek the DPO’s advice if one is designated.</p>
+    </section>
+
+    <section>
+      <h2>Codes of conduct, international transfers, and certification</h2>
+      <div class="grid">
+        <article class="tile"><h3>Codes of conduct</h3><p>Associations and representative bodies may develop codes to help specify how the GDPR applies in a sector. Codes must be approved by a competent supervisory authority (and, where required, follow the GDPR consistency procedure) before they become approved codes of conduct.</p></article>
+        <article class="tile"><h3>Transfers outside the EEA</h3><p>Transfers to a third country may rely on an adequacy decision by the European Commission. Where no adequacy decision applies, the GDPR generally requires appropriate safeguards or a specific derogation, together with the relevant assessment and documentation. A supervisory-authority authorisation is required only in particular cases, not as a general rule for every transfer.</p></article>
+        <article class="tile"><h3>Certification</h3><p>GDPR certification is voluntary and may provide a seal or certificate that demonstrates particular practices. Certification does not replace the controller’s or processor’s responsibility to comply with the law.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Practical implementation checklist</h2>
+      <ol class="principles">
+        <li>Identify personal data and any special categories being processed.</li>
+        <li>Clarify controller and processor roles, obligations, and agreements.</li>
+        <li>Assess whether a DPIA is required and document the reasoning.</li>
+        <li>Obtain management support and keep relevant people informed.</li>
+        <li>Review technologies and the risks they create for people’s data.</li>
+        <li>Plan implementation around identified threats, risks, and safeguards.</li>
+        <li>Determine whether a DPO is required and establish how the DPO will perform their duties.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>When the GDPR does not apply</h2>
+      <p>The GDPR has defined scope limits and exclusions. Examples relevant to these notes include:</p>
+      <ul>
+        <li>Processing by a natural person in the course of a purely personal or household activity.</li>
+        <li>Processing by competent authorities for preventing, investigating, detecting, or prosecuting criminal offences, executing criminal penalties, or safeguarding against and preventing threats to public security. Such law-enforcement processing is governed by a separate EU framework and national law.</li>
+      </ul>
+      <p class="muted">These are not the only limits on the GDPR’s scope; the precise legal framework depends on the activity and the organisation involved.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Introductory learning material · Check the GDPR and applicable national law for legal decisions.</div></footer>
+</body>
+</html>
